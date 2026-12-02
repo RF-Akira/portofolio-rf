@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio mahasiswa Informatika Rifki Permana Putra berisi profil, keahlian, daftar proyek web dan desktop, serta kontak.">
+  <title>Rifki Permana Putra | Portofolio Mahasiswa Informatika</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('rf-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (err) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#konten-utama" class="skip-link">Langsung ke konten utama</a>
+
+  <header class="site-header" id="beranda">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand-wrap">
+        <span class="brand-badge">
+          <img
+            id="brand-logo"
+            src="https://lh3.googleusercontent.com/d/16BWXvsJikBJ_bDrdivsc98CIG6aeFedd=w200"
+            width="40"
+            height="40"
+            alt="Logo RF"
+          >
+          <span id="brand-logo-fallback" class="brand-logo-fallback" hidden aria-hidden="true">RF</span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">RF PORTFOLIO</span>
+          <span class="brand-sub">PORTOFOLIO MAHASISWA</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="#profil" class="nav-link is-active" data-nav="profil">Profil</a></li>
+          <li><a href="#portofolio" class="nav-link" data-nav="portofolio">Proyek</a></li>
+          <li><a href="#keahlian" class="nav-link" data-nav="keahlian">Keahlian</a></li>
+          <li><a href="#tentang" class="nav-link" data-nav="tentang">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-pressed="false"
+          aria-label="Aktifkan tema terang"
+        >
+          <svg class="theme-icon icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <svg class="theme-icon icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
+          </svg>
+          <span class="theme-label">Terang</span>
+        </button>
+
+        <button
+          type="button"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Navigasi seluler" hidden>
+      <div class="container">
+        <ul class="mobile-nav-list">
+          <li><a href="#profil" class="mobile-nav-link">Profil</a></li>
+          <li><a href="#portofolio" class="mobile-nav-link">Proyek</a></li>
+          <li><a href="#keahlian" class="mobile-nav-link">Keahlian</a></li>
+          <li><a href="#tentang" class="mobile-nav-link">Tentang dan kontak</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="konten-utama" tabindex="-1">
+    <section id="profil" class="section-pad hero-section">
+      <div class="container">
+        <p class="eyebrow eyebrow-mint">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>TERBUKA UNTUK MAGANG &amp; KOLABORASI</span>
+        </p>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-kicker">PORTOFOLIO MAHASISWA</p>
+            <h1 class="hero-title">Rifki Permana Putra</h1>
+            <p class="hero-subtitle">Mahasiswa Informatika / Pengembang Web &amp; Desktop</p>
+            <p class="hero-bio">
+              Saya mahasiswa Informatika yang fokus belajar pengembangan aplikasi, cybersecurity, dan kriptografi. Di luar kuliah, saya rutin mengulik keamanan sistem dan perkembangan web3.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#portofolio" class="btn btn-primary">
+                <span>Lihat daftar proyek</span>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+              <a href="#tentang" class="btn btn-outline">Tentang saya</a>
+            </div>
+          </div>
+
+          <div class="profile-visual" id="profile-visual">
+            <span class="visual-dot" id="visual-dot" aria-hidden="true"></span>
+            <span class="visual-location">INDONESIA</span>
+
+            <div class="avatar-orbit" id="avatar-orbit">
+              <div class="avatar-ring">
+                <img
+                  id="profile-photo"
+                  src="https://lh3.googleusercontent.com/d/1QzL9iLncni1UEVhb8IFa6SLs_IsHY2Sx=w800"
+                  width="186"
+                  height="186"
+                  fetchpriority="high"
+                  alt="Foto profil Rifki Permana Putra"
+                >
+                <div id="photo-fallback" class="photo-fallback" hidden aria-hidden="true">
+                  <span>RF</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="visual-tags">
+              <span class="floating-tag">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"/>
+                  <polyline points="8 6 2 12 8 18"/>
+                </svg>
+                <span>WEB &amp; DESKTOP</span>
+              </span>
+              <span class="floating-tag">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+                <span>CYBERSECURITY</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <hr class="section-divider">
+
+        <dl class="academic-strip">
+          <div class="info-block">
+            <dt>KAMPUS</dt>
+            <dd>Universitas Satya Terra Bhinneka</dd>
+          </div>
+          <div class="info-block">
+            <dt>PROGRAM STUDI</dt>
+            <dd>Informatika</dd>
+          </div>
+          <div class="info-block">
+            <dt>FOKUS</dt>
+            <dd>Web, Desktop &amp; Keamanan Siber</dd>
+          </div>
+        </dl>
+
+        <div id="keahlian" class="skills-block reveal">
+          <p class="eyebrow eyebrow-blue">KEAHLIAN DAN MINAT</p>
+
+          <div class="skills-groups">
+            <div class="skill-group">
+              <h2 class="skill-group-title">Minat utama</h2>
+              <ul class="skill-chips">
+                <li class="skill-chip">Flutter / Dart</li>
+                <li class="skill-chip">React / Vite</li>
+                <li class="skill-chip">UI Development</li>
+                <li class="skill-chip">Cybersecurity</li>
+                <li class="skill-chip">Cryptography &amp; Web3</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h2 class="skill-group-title">Teknologi proyek</h2>
+              <ul class="skill-chips">
+                <li class="skill-chip">HTML5 / CSS3 / JS</li>
+                <li class="skill-chip">Node.js / Express</li>
+                <li class="skill-chip">EJS / Sequelize</li>
+                <li class="skill-chip">C# (.NET WPF)</li>
+                <li class="skill-chip">Java (JavaFX)</li>
+                <li class="skill-chip">MySQL / SQLite</li>
+                <li class="skill-chip">Python</li>
+                <li class="skill-chip">Git / GitHub</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portofolio" class="section-pad reveal">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow-blue">PROYEK / GITHUB RF-AKIRA</p>
+          <h2 class="display-title">Proyek yang<br>saya bangun.</h2>
+          <p class="section-lead">
+            Daftar aplikasi web dan desktop yang pernah saya kerjakan. Tiga proyek teratas terhubung ke repositori publik GitHub saya, lengkap dengan data bahasa pemrograman, bintang, dan fork terbaru.
+          </p>
+          <div class="section-head-actions">
+            <a href="https://github.com/RF-Akira" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+              <span>Buka profil GitHub</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+            <button type="button" id="sync-github" class="btn btn-outline">
+              Sinkronkan GitHub
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-toolbar" aria-label="Filter dan pencarian proyek">
+          <div class="filter-group" role="group" aria-label="Filter kategori proyek">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+              Semua (<span data-count="all">5</span>)
+            </button>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">
+              Web (<span data-count="web">3</span>)
+            </button>
+            <button type="button" class="filter-btn" data-filter="desktop" aria-pressed="false">
+              Desktop (<span data-count="desktop">2</span>)
+            </button>
+          </div>
+
+          <div class="search-field">
+            <label for="project-search" class="field-label">Cari proyek atau teknologi</label>
+            <div class="search-wrap">
+              <input
+                type="search"
+                id="project-search"
+                name="project-search"
+                placeholder="Misalnya: HR, MySQL, C#, React"
+                autocomplete="off"
+              >
+              <button type="button" id="clear-search" class="clear-btn" hidden>Hapus</button>
+            </div>
+          </div>
+        </div>
+
+        <p id="projects-status" class="projects-status" aria-live="polite">
+          Menampilkan 5 dari 5 proyek.
+        </p>
+
+        <div id="projects-loading" class="state-card" role="status" aria-live="polite" hidden>
+          <p class="state-title">Mengambil data dari GitHub...</p>
+          <p class="state-desc">Memperbarui bahasa pemrograman, jumlah bintang, dan fork dari akun RF-Akira.</p>
+        </div>
+
+        <div id="projects-error" class="state-card state-card-error" role="alert" hidden>
+          <p class="state-title">Gagal terhubung ke GitHub</p>
+          <p id="error-reason" class="state-desc">Koneksi ke GitHub API sedang bermasalah, jadi halaman ini menampilkan data cadangan lokal.</p>
+          <button type="button" id="retry-github" class="btn btn-primary">Coba sinkronkan lagi</button>
+        </div>
+
+        <div id="projects-empty" class="state-card" hidden>
+          <p class="state-title">Proyek tidak ditemukan</p>
+          <p id="empty-reason" class="state-desc">Ganti kata kunci pencarian atau pilih kategori Semua untuk melihat seluruh proyek.</p>
+          <button type="button" id="reset-filters" class="btn btn-primary">Reset filter dan pencarian</button>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+
+        <div class="experiments-bar">
+          <div class="experiments-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="4 17 10 11 4 5"/>
+              <line x1="12" y1="19" x2="20" y2="19"/>
+            </svg>
+          </div>
+          <div class="experiments-copy">
+            <p class="experiments-title">Lihat repositori lainnya di GitHub</p>
+            <p class="experiments-sub">Selain lima proyek di atas, arsip tugas kuliah dan latihan kode lainnya saya simpan di akun RF-Akira.</p>
+          </div>
+          <a
+            href="https://github.com/RF-Akira"
+            class="experiments-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka GitHub RF-Akira"
+          >
+            <span>Buka GitHub</span>
+            <span aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang" class="section-pad reveal">
+      <div class="container about-contact-grid">
+        <div class="about-column">
+          <p class="eyebrow eyebrow-blue">TENTANG SAYA</p>
+          <h2 class="section-title">Latar belakang dan kontak.</h2>
+          <p class="section-lead">
+            Sebelum kuliah S1 Informatika di Universitas Satya Terra Bhinneka, saya belajar Teknik Komputer dan Jaringan di SMKN 1 Percut Sei Tuan. Saat SMK, saya sempat menjalani praktik kerja sebagai IT Support di Horison Sky Kualanamu dan IT Engineer di PT. Media Antar Nusa. Sekarang saya banyak melatih skill pemrograman lewat proyek web dan desktop sambil mendalami keamanan sistem.
+          </p>
+
+          <div class="timeline-compact">
+            <h3 class="mini-heading">Riwayat pendidikan dan pengalaman</h3>
+            <ul class="timeline-list">
+              <li>
+                <span class="timeline-year">2024 - Sekarang</span>
+                <div>
+                  <p class="timeline-org">Universitas Satya Terra Bhinneka</p>
+                  <p class="timeline-role">S1 Informatika</p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-year">2020 - 2023</span>
+                <div>
+                  <p class="timeline-org">SMKN 1 Percut Sei Tuan</p>
+                  <p class="timeline-role">Teknik Komputer dan Jaringan</p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-year">Jul - Sep 2022</span>
+                <div>
+                  <p class="timeline-org">PT. Media Antar Nusa</p>
+                  <p class="timeline-role">IT Engineer (Praktik Kerja Lapangan)</p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-year">Jan - Mar 2022</span>
+                <div>
+                  <p class="timeline-org">Horison Sky Kualanamu</p>
+                  <p class="timeline-role">IT Support (Praktik Kerja Lapangan)</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="direct-channels">
+            <h3 class="mini-heading">Tautan publik</h3>
+            <div class="channel-links">
+              <a href="https://github.com/RF-Akira" class="channel-pill" target="_blank" rel="noopener noreferrer">
+                GitHub: github.com/RF-Akira <span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+            <div class="copy-row">
+              <button type="button" id="copy-github" class="btn btn-outline">Salin tautan GitHub</button>
+              <span id="copy-feedback" class="copy-feedback" aria-live="polite"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <p class="eyebrow eyebrow-blue">PESAN KOLABORASI</p>
+          <h3 class="contact-card-title">Siapkan draf pesan</h3>
+          <p class="contact-card-desc">
+            Isi nama, topik, dan pesan Anda di bawah untuk menyusun draf pesan kolaborasi yang siap disalin tanpa menampilkan kontak pribadi di halaman publik.
+          </p>
+
+          <form id="contact-form" novalidate>
+            <div id="form-error-summary" class="form-summary form-summary-error" role="alert" tabindex="-1" hidden></div>
+            <div id="form-success-summary" class="form-summary form-summary-success" role="status" aria-live="polite" hidden></div>
+
+            <div class="field-group">
+              <label for="sender-name" class="field-label">Nama lengkap</label>
+              <input
+                type="text"
+                id="sender-name"
+                name="senderName"
+                autocomplete="name"
+                placeholder="Nama Anda"
+                required
+                aria-describedby="sender-name-error"
+              >
+              <p id="sender-name-error" class="field-error" role="alert" hidden></p>
+            </div>
+
+            <div class="field-group">
+              <label for="sender-topic" class="field-label">Topik</label>
+              <select id="sender-topic" name="senderTopic">
+                <option value="Diskusi proyek">Diskusi proyek</option>
+                <option value="Kolaborasi tugas">Kolaborasi tugas</option>
+                <option value="Informasi magang">Informasi magang</option>
+                <option value="Lainnya">Lainnya</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label for="sender-message" class="field-label">Pesan</label>
+              <textarea
+                id="sender-message"
+                name="senderMessage"
+                rows="4"
+                placeholder="Tulis keperluan Anda, misalnya diskusi tugas atau kolaborasi proyek"
+                required
+                aria-describedby="sender-message-error"
+              ></textarea>
+              <p id="sender-message-error" class="field-error" role="alert" hidden></p>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Susun draf pesan</button>
+              <button type="reset" class="btn btn-outline">Kosongkan</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-group">
+        <span class="footer-mark">RF.</span>
+        <p class="footer-copy">Rifki Permana Putra, 2026</p>
+      </div>
+      <a href="#beranda" class="footer-top" aria-label="Kembali ke bagian atas halaman">
+        <span>Ke atas</span>
+        <span aria-hidden="true">&#8593;</span>
+      </a>
+    </div>
+  </footer>
+
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-top">
+        <div class="dialog-icon-box" id="dialog-icon-box" aria-hidden="true"></div>
+        <button type="button" id="dialog-close" class="dialog-close" aria-label="Tutup detail proyek">
+          <span aria-hidden="true">&#10005;</span>
+        </button>
+      </div>
+
+      <p id="dialog-status" class="eyebrow"></p>
+      <h2 id="dialog-title" class="dialog-title"></h2>
+      <p id="dialog-summary" class="dialog-summary"></p>
+
+      <div id="dialog-stats" class="dialog-stats"></div>
+
+      <hr class="section-divider">
+
+      <div class="dialog-section">
+        <h3 class="dialog-subtitle">FITUR UTAMA</h3>
+        <ul id="dialog-highlights" class="dialog-list"></ul>
+      </div>
+
+      <div class="dialog-section">
+        <h3 class="dialog-subtitle">TEKNOLOGI YANG DIPAKAI</h3>
+        <ul id="dialog-stack" class="tag-list"></ul>
+      </div>
+
+      <div class="dialog-info-box">
+        <p id="dialog-repo-note"></p>
+      </div>
+
+      <div class="dialog-actions">
+        <a id="dialog-repo-link" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer" hidden>
+          <span>Buka repositori</span>
+          <span aria-hidden="true">&#8599;</span>
+        </a>
+        <a href="https://github.com/RF-Akira" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+          <span>Profil GitHub</span>
+          <span aria-hidden="true">&#8599;</span>
+        </a>
+        <button type="button" id="dialog-close-bottom" class="btn btn-outline">Kembali ke daftar proyek</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
